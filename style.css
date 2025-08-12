@@ -1,0 +1,234 @@
+/* --------- Base Setup --------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s, color 0.3s;
+  padding: 20px;
+}
+
+/* --------- Dark Mode --------- */
+body.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+body.dark .quiz-container {
+  background-color: #1e1e1e;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+}
+
+body.dark .option {
+  background-color: #2c2c2c;
+  color: #fff;
+}
+
+body.dark .option.correct {
+  background-color: #2e7d32;
+}
+
+body.dark .option.wrong {
+  background-color: #c62828;
+}
+
+body.dark #toggle-theme {
+  background-color: #444;
+}
+
+
+body.dark .review-item {
+  background-color: #2c2c2c;
+  color: #f1f1f1; /* 👈 fixes black text issue */
+  border-left: 4px solid #00c6ff;
+}
+
+.review-item strong {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+/* --------- Quiz Container --------- */
+.quiz-container {
+  background-color: white;
+  max-width: 600px;
+  width: 100%;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s;
+}
+
+/* --------- Header --------- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #0077cc;
+}
+
+#toggle-theme {
+  background-color: #eee;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* --------- Question Area --------- */
+#question-text {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.option {
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 10px 0;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  border: 2px solid transparent;
+}
+
+.option:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.02);
+}
+
+.option.correct {
+  background-color: #c8e6c9;
+  border-color: #2e7d32;
+}
+
+.option.wrong {
+  background-color: #ffcdd2;
+  border-color: #c62828;
+}
+
+/* --------- Navigation --------- */
+.navigation {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+#next-btn, #start-btn, #restart-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#next-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+#next-btn:hover:enabled,
+#start-btn:hover,
+#restart-btn:hover {
+  background-color: #005fa3;
+}
+
+/* --------- Timer + Progress --------- */
+.question-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+#timer {
+  font-weight: bold;
+  color: #e65100;
+}
+
+.progress-bar {
+  height: 12px;
+  width: 100%;
+  background-color: #ddd;
+  border-radius: 6px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+#progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #0077cc, #00c6ff);
+  transition: width 0.3s ease-in-out;
+}
+
+/* --------- Result Screen --------- */
+#result-screen {
+  text-align: center;
+}
+
+#final-score {
+  font-size: 1.4rem;
+  margin: 15px 0;
+}
+
+#review-answers {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.review-item {
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  border-left: 4px solid #0077cc;
+}
+
+/* --------- Hidden Class --------- */
+.hidden {
+  display: none;
+}
+
+/* --------- Responsive Design --------- */
+@media (max-width: 600px) {
+  .quiz-container {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  #question-text {
+    font-size: 1.2rem;
+  }
+
+  .option {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  #next-btn, #start-btn, #restart-btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}

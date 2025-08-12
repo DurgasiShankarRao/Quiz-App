@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <header>
+      <h1>🚀 Quiz App</h1>
+      <button id="toggle-theme">🌙</button>
+    </header>
+
+    <div id="start-screen">
+      <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <div id="quiz-box" class="hidden">
+      <div class="question-header">
+        <div id="question-number">Question 1 of 10</div>
+        <div id="timer">⏳ 15s</div>
+      </div>
+      <h2 id="question-text">Loading...</h2>
+      <div id="options-container"></div>
+      <div class="navigation">
+        <button id="next-btn" disabled>Next</button>
+      </div>
+      <div class="progress-bar">
+        <div id="progress"></div>
+      </div>
+    </div>
+
+    <div id="result-screen" class="hidden">
+      <h2>Quiz Completed ✅</h2>
+      <p id="final-score">You scored 0/10</p>
+      <div id="review-answers"></div>
+      <button id="restart-btn">Restart Quiz</button>
+    </div>
+  </div>
+
+  <audio id="correct-sound" src="assets/correct.mp3" preload="auto"></audio>
+  <audio id="wrong-sound" src="assets/wrong.wav" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

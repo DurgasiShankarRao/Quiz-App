@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What does HTML stand for?",
+    "options": ["Hyperlinks and Text Markup Language", "Home Tool Markup Language", "Hyper Text Markup Language", "Hyper Text Markdown Language"],
+    "answer": "Hyper Text Markup Language"
+  },
+  {
+    "question": "Which language runs in a web browser?",
+    "options": ["Java", "C", "Python", "JavaScript"],
+    "answer": "JavaScript"
+  },
+  {
+    "question": "What does CSS stand for?",
+    "options": ["Creative Style Sheets", "Cascading Style Sheets", "Colorful Style Sheets", "Computer Style Sheets"],
+    "answer": "Cascading Style Sheets"
+  },
+  {
+    "question": "Which company developed the React.js library?",
+    "options": ["Google", "Facebook", "Microsoft", "Twitter"],
+    "answer": "Facebook"
+  },
+  {
+    "question": "Which HTML tag is used to define an internal style sheet?",
+    "options": ["<style>", "<css>", "<script>", "<link>"],
+    "answer": "<style>"
+  },
+  {
+    "question": "Which protocol is used to fetch web pages from a server?",
+    "options": ["FTP", "HTTP", "SMTP", "SNMP"],
+    "answer": "HTTP"
+  },
+  {
+    "question": "What is the correct syntax to output 'Hello World' in JavaScript?",
+    "options": ["echo 'Hello World';", "console.log('Hello World');", "print('Hello World');", "printf('Hello World');"],
+    "answer": "console.log('Hello World');"
+  },
+  {
+    "question": "Which property is used to change the text color in CSS?",
+    "options": ["text-color", "color", "font-color", "text-style"],
+    "answer": "color"
+  },
+  {
+    "question": "What does DOM stand for?",
+    "options": ["Document Object Model", "Data Object Model", "Desktop Object Method", "Digital Ordinance Model"],
+    "answer": "Document Object Model"
+  },
+  {
+    "question": "Which symbol is used for comments in JavaScript?",
+    "options": ["<!-- -->", "//", "##", "/* */"],
+    "answer": "//"
+  }
+]
